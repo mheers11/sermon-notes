@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TCG sermon notes</title>
+<meta name="claude:search" content="Fill-in-the-blank sermon notes for a church, made for phones. People type into blanks and note boxes during the message, their notes save on their phone, and they can save a finished PDF. Each sermon takes the artwork, colors and lettering of its series. Also known as a digital bulletin or sermon outline.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="page"><p class="loading">Loading the notes…</p></main>
+<div id="bar" hidden>
+  <p id="status" role="status"></p>
+  <button id="size" type="button" aria-label="Change text size"><span aria-hidden="true">A<b>A</b></span></button>
+  <button id="more" type="button">More</button>
+  <button id="pdf" type="button" class="main">Save PDF</button>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <h2 id="sheet-title">Your notes</h2>
+  <button id="send" type="button">Send as a message or email</button>
+  <button id="copy" type="button">Copy as text</button>
+  <button id="show" type="button">Fill in the rest of the blanks</button>
+  <button id="clear" type="button">Clear this page</button>
+  <button id="close" type="button" class="main">Done</button>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

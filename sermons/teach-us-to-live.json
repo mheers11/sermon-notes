@@ -1,0 +1,32 @@
+{
+  "scripture": "Psalm 90:1–17 and Matthew 11:28–30",
+  "blocks": [
+    {"type":"point","text":"How’s life?"},
+    {"type":"notes","id":"n-life"},
+    {"type":"stats","items":[
+      {"num":"59%","text":"feel they’re doing everything right but are still falling behind."},
+      {"num":"72%","text":"view stress as something they must live with."}],
+      "source":"American Psychological Association, Stress in America 2026"},
+    {"type":"stats","items":[
+      {"num":"Nearly 19M","text":"self-help books sold in the U.S. in 2019."},
+      {"num":"14.7%","text":"increase in self-help print book sales in 2025."}],
+      "source":"NPD BookScan (2020); Circana BookScan via Publishers Weekly (2026)"},
+    {"type":"verse","text":"“Lord, you have been our dwelling place throughout all generations. Before the mountains were born or you brought forth the whole world, from everlasting to everlasting you are God.","ref":"Psalm 90:1–2 (NIV)"},
+    {"type":"verse","text":"You turn people back to dust, saying, “Return to dust, you mortals.” A thousand years in your sight are like a day that has just gone by, or like a watch in the night.","ref":"Psalm 90:3–4 (NIV)"},
+    {"type":"verse","text":"Yet you sweep people away in the sleep of death—they are like the new grass of the morning: In the morning it springs up new, but by evening it is dry and withered.”","ref":"Psalm 90:5–6 (NIV)"},
+    {"type":"notes","id":"n-psalm"},
+    {"type":"verse","text":"“Teach us to number our days, that we may gain a heart of wisdom.”","ref":"Psalm 90:12 (NIV)"},
+    {"type":"point","text":"Teach us to [[b-value:value]] our days"},
+    {"type":"notes","id":"n-value"},
+    {"type":"point","text":"Teach us to find [[b-satisfaction:satisfaction]] in You"},
+    {"type":"verse","text":"“…Have compassion on your servants. Satisfy us in the morning with your unfailing love, that we may sing for joy and be glad all our days.”","ref":"Psalm 90:13–14 (NIV)"},
+    {"type":"notes","id":"n-satisfaction"},
+    {"type":"verse","text":"“May your deeds be shown to your servants, your splendor to their children. May the favor of the Lord our God rest on us; establish the work of our hands for us—yes, establish the work of our hands.”","ref":"Psalm 90:16–17 (NIV)"},
+    {"type":"point","text":"Teach us to live a life that [[b-matters:matters]]"},
+    {"type":"notes","id":"n-matters"},
+    {"type":"big","text":"I don’t just want to be good at what I do. I want to be [[b-wise:wise]] in how I live."},
+    {"type":"verse","text":"“Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”","ref":"Matthew 11:28–30 (NIV)"},
+    {"type":"point","text":"The life God intended for us is a life we [[b-learn:learn]] from Jesus."},
+    {"type":"notes","id":"n-jesus"}
+  ]
+}

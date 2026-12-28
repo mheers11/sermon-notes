@@ -1,0 +1,14 @@
+{
+  "scripture": "Proverbs 1:1–7; 9:10",
+  "draftNote": "Design preview from the series guide. The message points will come from the manuscript.",
+  "blocks": [
+    {"type":"verse","text":"“The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding.”","ref":"Proverbs 9:10 (NIV)"},
+    {"type":"point","text":"A wise life begins with [[b-humility:humility]] before God."},
+    {"type":"notes","id":"n-main"},
+    {"type":"big","text":"Am I asking God to bless my plans, or am I willing to let Him shape who I become?"},
+    {"type":"notes","id":"n-response","label":"My response"},
+    {"type":"point","text":"This week’s practice: Read"},
+    {"type":"text","text":"Establish a daily time and place for Scripture."},
+    {"type":"notes","id":"n-practice","label":"My time and place"}
+  ]
+}

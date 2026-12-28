@@ -1,0 +1,10 @@
+{
+  "name": "The Art of Living",
+  "colors": {"bg":"#F2F1EC","ink":"#132F40","soft":"#FFFFFF","line":"#7D95A1","label":"#426D84","accent":"#C69A49","band":"#D0E1E8","bandInk":"#132F40","bandAccent":"#132F40"},
+  "display": {"family":"Noto Serif Display","web":"fonts/noto-serif-display-400.woff2","pdf":"fonts/noto-serif-display-400.ttf"},
+  "body": {"family":"Lato","web":"fonts/lato-400.woff2","pdf":"fonts/lato-400.ttf"},
+  "bold": {"web":"fonts/lato-700.woff2","pdf":"fonts/lato-700.ttf"},
+  "bodyScale": 1,
+  "hero": {"src":"art/living-hero.jpg","alt":"Painted tree with blue and gold leaves above blue ridges and a gold sun","position":"8% 40%","titleInArt":false},
+  "pdfArt": {"src":"art/living-pdf.jpg","ratio":0.4687}
+}

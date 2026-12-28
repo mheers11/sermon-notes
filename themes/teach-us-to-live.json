@@ -1,0 +1,11 @@
+{
+  "name": "Teach Us to Live",
+  "colors": {"bg":"#EDE4CF","ink":"#283F3F","soft":"#F7F1E3","line":"#8A7B5C","label":"#AF231D","accent":"#DF322C","band":"#283F3F","bandInk":"#EDE4CF","bandAccent":"#F0B469"},
+  "display": {"family":"Yeseva One","web":"fonts/yeseva-one-400.woff2","pdf":"fonts/yeseva-one-400.ttf"},
+  "body": {"family":"Alegreya Sans","web":"fonts/alegreya-sans-500.woff2","pdf":"fonts/alegreya-sans-500.ttf"},
+  "bold": {"web":"fonts/alegreya-sans-700.woff2","pdf":"fonts/alegreya-sans-700.ttf"},
+  "bodyScale": 1.1,
+  "hero": {"src":"art/teach-title.jpg","alt":"Teach Us to Live, in red script lettering surrounded by holly, berries and gold stars","position":"50% 0","titleInArt":true},
+  "bandArt": "art/teach-dark.jpg",
+  "pdfArt": {"src":"art/teach-pdf.jpg","ratio":0.477}
+}
